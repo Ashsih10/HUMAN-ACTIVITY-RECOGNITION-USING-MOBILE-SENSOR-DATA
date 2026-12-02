@@ -113,6 +113,3 @@ jupyter notebook DS.ipynb
 └── README.md
 ```
 
-## License
-
-Add a license of your choice (e.g. MIT) and confirm the dataset's source and terms before publishing the CSV.
